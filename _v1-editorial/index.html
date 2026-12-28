@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavya Namani — AI &amp; Machine Learning</title>
+<meta name="description" content="Bhavya Namani, B.Tech student in Artificial Intelligence and Machine Learning in Hyderabad: deep learning, computer vision and full-stack projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23b8371f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <a class="mark" href="#top" aria-label="Bhavya Namani, back to top"><span aria-hidden="true">BN</span></a>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#karate">Karate</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="name">
+    <div class="hero-text">
+      <p class="kicker">Hyderabad, India</p>
+      <h1 id="name">Bhavya <em>Namani</em></h1>
+      <p class="lede">I’m a B.Tech student in Artificial Intelligence and Machine Learning. I build deep learning models, computer vision systems and full-stack applications, and I want to apply them to real-world products.</p>
+      <p class="actions">
+        <a class="button" href="#projects">See the projects</a>
+        <a class="quiet" href="https://github.com/bhavnamani">GitHub</a>
+        <a class="quiet" href="https://www.linkedin.com/in/bhavyanamani">LinkedIn</a>
+      </p>
+    </div>
+    <figure class="field">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <figcaption>
+        <span>A toy wave simulation, not research data. Click or tap to disturb it.</span>
+        <button type="button" id="pause" hidden>Pause</button>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="research" aria-labelledby="h-research">
+    <h2 id="h-research">Research</h2>
+    <div class="body">
+      <p class="meta"><time datetime="2026-06-01">1 June</time> – <time datetime="2026-07-31">31 July 2026</time> · Chennai</p>
+      <h3>Summer Intern, Centre for Nondestructive Evaluation, IIT Madras</h3>
+      <dl class="figures">
+        <div><dt>SSIM on held-out simulation data</dt><dd>&gt; 0.99</dd></div>
+        <div><dt>Reduction in epoch time</dt><dd>≈ 6×</dd></div>
+      </dl>
+      <ul class="notes">
+        <li>Designed a deep learning framework for spatiotemporal physical field reconstruction using UNet++ with CBAM attention, with generalization to unseen structural configurations.</li>
+        <li>Built end-to-end ML pipelines for heterogeneous data sources, resolving training instability (amplitude collapse, interpolation artifacts, rollout divergence) through Gradient Difference Loss, measurement masking and gradient clipping.</li>
+        <li>Implemented multi-step rollout training with scheduled sampling, and optimized distributed training with HuggingFace Accelerate and fp16 mixed precision across dual GPUs.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="h-projects">
+    <h2 id="h-projects">Projects</h2>
+    <div class="body">
+      <article class="project">
+        <p class="meta">Post-quantum cryptography migration platform</p>
+        <h3>CryptoNex</h3>
+        <p>An 11-phase static-analysis platform that scans GitHub repositories or ZIPs for cryptographic usage, with confidence-scored, evidence-backed findings.</p>
+        <p class="counts"><span><b>7</b> languages</span><span><b>29</b> algorithms detected</span><span><b>15</b> dependency manifest formats</span></p>
+        <ul class="notes">
+          <li>CI/CD policy gate and scan-to-scan drift reports to block weak algorithms (MD5, DES, RSA &lt; 2048).</li>
+          <li>CBOM export and migration planning from RSA/ECDSA to ML-KEM/ML-DSA.</li>
+          <li>Hardened for untrusted input: scanned code is never executed, ZIP paths are validated, sizes are limited, secrets are redacted and CORS uses a strict allowlist.</li>
+        </ul>
+        <ul class="tags" aria-label="Built with"><li>FastAPI</li><li>React</li></ul>
+      </article>
+
+      <article class="project">
+        <p class="meta">Genetic disease prediction platform</p>
+        <h3>GeneCode</h3>
+        <p>A full-stack web platform that predicts hereditary disease risk using a Random Forest model trained on medical datasets.</p>
+        <ul class="notes">
+          <li>Handled data preprocessing with Pandas.</li>
+          <li>Collaborated across the stack to ship an AI health chatbot and a location-based hospital finder.</li>
+        </ul>
+        <ul class="tags" aria-label="Built with"><li>Flask</li><li>HTML, CSS, JavaScript</li><li>Random Forest</li><li>Pandas</li></ul>
+      </article>
+
+      <article class="project">
+        <p class="meta">Computer vision</p>
+        <h3>Real-Time Hand Gesture Recognition</h3>
+        <p>Tracks hand landmarks from a live webcam feed and classifies gestures: thumbs up, open palm and fist.</p>
+        <ul class="notes">
+          <li>Designed for low-latency inference, drawing live predictions as overlays on the video stream.</li>
+        </ul>
+        <ul class="tags" aria-label="Built with"><li>Python</li><li>OpenCV</li><li>MediaPipe</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="karate" class="band" aria-labelledby="h-karate">
+    <h2 id="h-karate">Karate</h2>
+    <div class="body">
+      <p class="pull">International karate athlete. I represented India at the World Karate Championships held in Germany and Canada.</p>
+      <ul class="medals" aria-label="Medals: 1 silver and 2 bronze">
+        <li class="silver"><span aria-hidden="true"></span>Silver</li>
+        <li class="bronze"><span aria-hidden="true"></span>Bronze</li>
+        <li class="bronze"><span aria-hidden="true"></span>Bronze</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="toolkit" aria-labelledby="h-toolkit">
+    <h2 id="h-toolkit">Toolkit</h2>
+    <dl class="body rows">
+      <div><dt>Languages</dt><dd>Python, Java, C, SQL</dd></div>
+      <div><dt>AI / ML</dt><dd>PyTorch, Scikit-learn, NumPy, Pandas, OpenCV, MediaPipe</dd></div>
+      <div><dt>Backend and tools</dt><dd>FastAPI, Flask, SQLAlchemy, Git, GitHub, pytest, Vercel, VS Code, PyCharm</dd></div>
+      <div><dt>Web</dt><dd>HTML, CSS, JavaScript, React, Streamlit</dd></div>
+      <div><dt>Working with people</dt><dd>Problem solving, team collaboration, communication, public speaking</dd></div>
+    </dl>
+  </section>
+
+  <section id="education" aria-labelledby="h-education">
+    <h2 id="h-education">Education</h2>
+    <div class="body">
+      <p class="meta">2024 – 2028 (expected) · Hyderabad</p>
+      <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+      <p>Geethanjali College of Engineering and Technology (JNTUH) · CGPA 9.35</p>
+      <p class="small">Coursework: Statistics for Machine Learning, Artificial Intelligence, Data Warehousing and Data Mining, Data Structures, Design and Analysis of Algorithms, Operating Systems, DBMS, Computer Networks, Object-Oriented Programming, Web Technologies, Computer Architecture.</p>
+
+      <h3 class="sub">Certifications and courses</h3>
+      <ul class="notes">
+        <li>AI with Machine Learning, E-Cell BITS Pilani, 2024</li>
+        <li>SQL (Basic), HackerRank — <a href="https://www.hackerrank.com/certificates/0314e2fe715c">view certificate<span class="sr"> for SQL (Basic)</span></a></li>
+        <li>Python Essentials 1, Cisco Networking Academy — <a href="https://drive.google.com/file/d/19nje2j5uFAM6Gd5_4TQIDzOBk8qOlesV/view?usp=sharing">view certificate<span class="sr"> for Python Essentials 1</span></a></li>
+      </ul>
+
+      <h3 class="sub">Hackathons</h3>
+      <ul class="notes">
+        <li>Selected among the top 15 teams at the Codeathon at Microsoft, Hyderabad (Forge Alumnus), September 2026.</li>
+        <li>Selected for the Smart India Hackathon internal hackathon at the institutional level.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <div class="body">
+      <p class="pull">Want to talk about machine learning or a project?</p>
+      <p><a class="email" href="mailto:bhavnamani2006@gmail.com">bhavnamani2006@<wbr>gmail.com</a></p>
+      <p class="actions">
+        <a class="quiet" href="https://github.com/bhavnamani">github.com/bhavnamani</a>
+        <a class="quiet" href="https://www.linkedin.com/in/bhavyanamani">linkedin.com/in/bhavyanamani</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer><p>© <span id="year">2026</span> Bhavya Namani</p></footer>
+<script src="main.js" defer></script>
+</body>
+</html>
